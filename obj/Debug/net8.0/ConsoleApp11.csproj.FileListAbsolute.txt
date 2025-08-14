@@ -1,0 +1,14 @@
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\bin\Debug\net8.0\ConsoleApp11.exe
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\bin\Debug\net8.0\ConsoleApp11.deps.json
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\bin\Debug\net8.0\ConsoleApp11.runtimeconfig.json
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\bin\Debug\net8.0\ConsoleApp11.dll
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\bin\Debug\net8.0\ConsoleApp11.pdb
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.AssemblyInfoInputs.cache
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.AssemblyInfo.cs
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.csproj.CoreCompileInputs.cache
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.dll
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\obj\Debug\net8.0\refint\ConsoleApp11.dll
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.pdb
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.genruntimeconfig.cache
+C:\Users\Js\Downloads\c#\ConsoleApp11\ConsoleApp11\obj\Debug\net8.0\ref\ConsoleApp11.dll
