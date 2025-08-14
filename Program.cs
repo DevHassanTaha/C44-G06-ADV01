@@ -12,9 +12,13 @@ namespace ConsoleApp11
             Console.WriteLine(range.IsInRange(0));
             Console.WriteLine(range.Length()); 
             #endregion
+
+                
             Console.WriteLine("======================================");
             Console.WriteLine("======================================");
             Console.WriteLine("======================================");
+
+            
             #region Reversre
             ArrayList list = new ArrayList { 1, 1, 2, 3, 4, "djhdj", "jkfjgk", 34563.34, 433 };
 
@@ -24,9 +28,13 @@ namespace ConsoleApp11
                 Console.WriteLine(item);
             }
             #endregion
+
+                
             Console.WriteLine("======================================");
             Console.WriteLine("======================================");
             Console.WriteLine("======================================");
+
+            
             #region evenmumbers
             List<int> numbers = new List<int> { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
             List<int> evenNumbers = even_numbers.evennumbers(numbers);
@@ -36,9 +44,13 @@ namespace ConsoleApp11
                 Console.WriteLine(evenNumber);
             }
             #endregion
+
+                
             Console.WriteLine("======================================");
             Console.WriteLine("======================================");
             Console.WriteLine("======================================");
+
+            
             #region FixedSizeList
             FixedSizeList<int> List = new FixedSizeList<int>(5);
             List.Add(1);
