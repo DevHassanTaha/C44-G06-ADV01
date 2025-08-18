@@ -22,7 +22,7 @@ namespace ConsoleApp11
             return value.CompareTo(Min) > 0 && value.CompareTo(Max) < 0;
         }
 
-        public dynamic Length()
+        public double Length()
         {
             return Convert.ToDouble(Max) - Convert.ToDouble(Min);
         }
